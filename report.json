@@ -1,0 +1,515 @@
+{
+  "query_1": [
+    {
+      "request_type": "Tier 2 closure",
+      "completed": 92,
+      "within_sla_pct": 37.0,
+      "avg_cycle_days": 6.3
+    },
+    {
+      "request_type": "Opening",
+      "completed": 234,
+      "within_sla_pct": 66.7,
+      "avg_cycle_days": 2.85
+    },
+    {
+      "request_type": "Tier 1 closure",
+      "completed": 128,
+      "within_sla_pct": 69.5,
+      "avg_cycle_days": 2.03
+    }
+  ],
+  "query_2": [
+    {
+      "team": "Central",
+      "exception_reason": "Approval pending",
+      "cases": 8
+    },
+    {
+      "team": "West",
+      "exception_reason": "Validation mismatch",
+      "cases": 7
+    },
+    {
+      "team": "Central",
+      "exception_reason": "Validation mismatch",
+      "cases": 6
+    },
+    {
+      "team": "West",
+      "exception_reason": "Missing document",
+      "cases": 5
+    },
+    {
+      "team": "Central",
+      "exception_reason": "Missing document",
+      "cases": 4
+    },
+    {
+      "team": "North",
+      "exception_reason": "Approval pending",
+      "cases": 4
+    },
+    {
+      "team": "North",
+      "exception_reason": "Validation mismatch",
+      "cases": 3
+    },
+    {
+      "team": "West",
+      "exception_reason": "Approval pending",
+      "cases": 3
+    },
+    {
+      "team": "North",
+      "exception_reason": "Missing document",
+      "cases": 1
+    }
+  ],
+  "query_3": [
+    {
+      "project_id": "IM-043",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": -6,
+      "blockers": 4,
+      "progress_pct": 25.0
+    },
+    {
+      "project_id": "IM-015",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": -3,
+      "blockers": 3,
+      "progress_pct": 25.0
+    },
+    {
+      "project_id": "IM-049",
+      "phase": "Configuration",
+      "risk": "Low",
+      "days_to_target": -8,
+      "blockers": 1,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-037",
+      "phase": "Configuration",
+      "risk": "Low",
+      "days_to_target": -7,
+      "blockers": 1,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-047",
+      "phase": "Testing",
+      "risk": "Low",
+      "days_to_target": -7,
+      "blockers": 1,
+      "progress_pct": 58.3
+    },
+    {
+      "project_id": "IM-019",
+      "phase": "Configuration",
+      "risk": "Low",
+      "days_to_target": -5,
+      "blockers": 1,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-010",
+      "phase": "Go-live",
+      "risk": "Low",
+      "days_to_target": -4,
+      "blockers": 1,
+      "progress_pct": 66.7
+    },
+    {
+      "project_id": "IM-014",
+      "phase": "Discovery",
+      "risk": "Low",
+      "days_to_target": -4,
+      "blockers": 1,
+      "progress_pct": 8.3
+    },
+    {
+      "project_id": "IM-009",
+      "phase": "Discovery",
+      "risk": "Low",
+      "days_to_target": -3,
+      "blockers": 1,
+      "progress_pct": 8.3
+    },
+    {
+      "project_id": "IM-087",
+      "phase": "Discovery",
+      "risk": "High",
+      "days_to_target": -3,
+      "blockers": 1,
+      "progress_pct": 16.7
+    },
+    {
+      "project_id": "IM-017",
+      "phase": "Configuration",
+      "risk": "Medium",
+      "days_to_target": -2,
+      "blockers": 1,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-059",
+      "phase": "Testing",
+      "risk": "Low",
+      "days_to_target": -2,
+      "blockers": 1,
+      "progress_pct": 50.0
+    },
+    {
+      "project_id": "IM-072",
+      "phase": "Configuration",
+      "risk": "Medium",
+      "days_to_target": -2,
+      "blockers": 1,
+      "progress_pct": 33.3
+    },
+    {
+      "project_id": "IM-021",
+      "phase": "Configuration",
+      "risk": "Low",
+      "days_to_target": -1,
+      "blockers": 1,
+      "progress_pct": 33.3
+    },
+    {
+      "project_id": "IM-079",
+      "phase": "Discovery",
+      "risk": "Medium",
+      "days_to_target": -1,
+      "blockers": 1,
+      "progress_pct": 0.0
+    },
+    {
+      "project_id": "IM-071",
+      "phase": "Testing",
+      "risk": "Medium",
+      "days_to_target": -8,
+      "blockers": 0,
+      "progress_pct": 50.0
+    },
+    {
+      "project_id": "IM-086",
+      "phase": "Configuration",
+      "risk": "Medium",
+      "days_to_target": -8,
+      "blockers": 0,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-076",
+      "phase": "Discovery",
+      "risk": "Low",
+      "days_to_target": -7,
+      "blockers": 0,
+      "progress_pct": 16.7
+    },
+    {
+      "project_id": "IM-006",
+      "phase": "Testing",
+      "risk": "Low",
+      "days_to_target": -6,
+      "blockers": 0,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-064",
+      "phase": "Configuration",
+      "risk": "Low",
+      "days_to_target": -5,
+      "blockers": 0,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-060",
+      "phase": "Configuration",
+      "risk": "Medium",
+      "days_to_target": -3,
+      "blockers": 0,
+      "progress_pct": 25.0
+    },
+    {
+      "project_id": "IM-020",
+      "phase": "Discovery",
+      "risk": "Low",
+      "days_to_target": -2,
+      "blockers": 0,
+      "progress_pct": 8.3
+    },
+    {
+      "project_id": "IM-052",
+      "phase": "Go-live",
+      "risk": "Low",
+      "days_to_target": -2,
+      "blockers": 0,
+      "progress_pct": 83.3
+    },
+    {
+      "project_id": "IM-075",
+      "phase": "Testing",
+      "risk": "High",
+      "days_to_target": 2,
+      "blockers": 4,
+      "progress_pct": 66.7
+    },
+    {
+      "project_id": "IM-027",
+      "phase": "Go-live",
+      "risk": "High",
+      "days_to_target": 7,
+      "blockers": 4,
+      "progress_pct": 83.3
+    },
+    {
+      "project_id": "IM-044",
+      "phase": "Discovery",
+      "risk": "High",
+      "days_to_target": 15,
+      "blockers": 4,
+      "progress_pct": 16.7
+    },
+    {
+      "project_id": "IM-034",
+      "phase": "Testing",
+      "risk": "High",
+      "days_to_target": 16,
+      "blockers": 4,
+      "progress_pct": 58.3
+    },
+    {
+      "project_id": "IM-012",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": 26,
+      "blockers": 4,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-018",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": 10,
+      "blockers": 3,
+      "progress_pct": 41.7
+    },
+    {
+      "project_id": "IM-088",
+      "phase": "Discovery",
+      "risk": "High",
+      "days_to_target": 10,
+      "blockers": 3,
+      "progress_pct": 16.7
+    },
+    {
+      "project_id": "IM-066",
+      "phase": "Testing",
+      "risk": "High",
+      "days_to_target": 13,
+      "blockers": 2,
+      "progress_pct": 50.0
+    },
+    {
+      "project_id": "IM-065",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": 21,
+      "blockers": 2,
+      "progress_pct": 33.3
+    },
+    {
+      "project_id": "IM-074",
+      "phase": "Testing",
+      "risk": "High",
+      "days_to_target": 35,
+      "blockers": 2,
+      "progress_pct": 66.7
+    },
+    {
+      "project_id": "IM-029",
+      "phase": "Configuration",
+      "risk": "High",
+      "days_to_target": 19,
+      "blockers": 1,
+      "progress_pct": 25.0
+    }
+  ],
+  "query_4": [
+    {
+      "month": "2026-07",
+      "category": "Home office",
+      "revenue": 42268.0,
+      "contribution": 10414.48,
+      "contribution_margin_pct": 24.6
+    },
+    {
+      "month": "2026-07",
+      "category": "Storage",
+      "revenue": 32854.0,
+      "contribution": 9459.41,
+      "contribution_margin_pct": 28.8
+    },
+    {
+      "month": "2026-07",
+      "category": "Tech accessories",
+      "revenue": 34098.0,
+      "contribution": 9515.5,
+      "contribution_margin_pct": 27.9
+    },
+    {
+      "month": "2026-08",
+      "category": "Home office",
+      "revenue": 35986.0,
+      "contribution": 7817.79,
+      "contribution_margin_pct": 21.7
+    },
+    {
+      "month": "2026-08",
+      "category": "Storage",
+      "revenue": 33121.0,
+      "contribution": 8623.34,
+      "contribution_margin_pct": 26.0
+    },
+    {
+      "month": "2026-08",
+      "category": "Tech accessories",
+      "revenue": 39834.0,
+      "contribution": 14129.05,
+      "contribution_margin_pct": 35.5
+    },
+    {
+      "month": "2026-09",
+      "category": "Home office",
+      "revenue": 32664.0,
+      "contribution": 12148.0,
+      "contribution_margin_pct": 37.2
+    },
+    {
+      "month": "2026-09",
+      "category": "Storage",
+      "revenue": 33635.0,
+      "contribution": 11533.69,
+      "contribution_margin_pct": 34.3
+    },
+    {
+      "month": "2026-09",
+      "category": "Tech accessories",
+      "revenue": 26252.0,
+      "contribution": 7590.25,
+      "contribution_margin_pct": 28.9
+    },
+    {
+      "month": "2026-10",
+      "category": "Home office",
+      "revenue": 27475.0,
+      "contribution": 7164.65,
+      "contribution_margin_pct": 26.1
+    },
+    {
+      "month": "2026-10",
+      "category": "Storage",
+      "revenue": 28801.0,
+      "contribution": 7121.06,
+      "contribution_margin_pct": 24.7
+    },
+    {
+      "month": "2026-10",
+      "category": "Tech accessories",
+      "revenue": 25941.0,
+      "contribution": 6640.48,
+      "contribution_margin_pct": 25.6
+    },
+    {
+      "month": "2026-11",
+      "category": "Home office",
+      "revenue": 35084.0,
+      "contribution": 9169.89,
+      "contribution_margin_pct": 26.1
+    },
+    {
+      "month": "2026-11",
+      "category": "Storage",
+      "revenue": 31722.0,
+      "contribution": 8780.71,
+      "contribution_margin_pct": 27.7
+    },
+    {
+      "month": "2026-11",
+      "category": "Tech accessories",
+      "revenue": 22907.0,
+      "contribution": 6344.49,
+      "contribution_margin_pct": 27.7
+    },
+    {
+      "month": "2026-12",
+      "category": "Home office",
+      "revenue": 30410.0,
+      "contribution": 9652.04,
+      "contribution_margin_pct": 31.7
+    },
+    {
+      "month": "2026-12",
+      "category": "Storage",
+      "revenue": 27842.0,
+      "contribution": 8288.47,
+      "contribution_margin_pct": 29.8
+    },
+    {
+      "month": "2026-12",
+      "category": "Tech accessories",
+      "revenue": 24374.0,
+      "contribution": 7784.15,
+      "contribution_margin_pct": 31.9
+    }
+  ],
+  "query_5": [
+    {
+      "sku": "SKU-003",
+      "product": "Desk mat 3",
+      "on_hand": 55,
+      "lead_time_demand": 97.3,
+      "replenishment_gap": 43
+    },
+    {
+      "sku": "SKU-027",
+      "product": "Desk mat 27",
+      "on_hand": 20,
+      "lead_time_demand": 49.5,
+      "replenishment_gap": 30
+    },
+    {
+      "sku": "SKU-028",
+      "product": "Stand 28",
+      "on_hand": 42,
+      "lead_time_demand": 68.6,
+      "replenishment_gap": 27
+    },
+    {
+      "sku": "SKU-007",
+      "product": "Hub 7",
+      "on_hand": 1,
+      "lead_time_demand": 24.5,
+      "replenishment_gap": 24
+    },
+    {
+      "sku": "SKU-002",
+      "product": "Cable 2",
+      "on_hand": 19,
+      "lead_time_demand": 39.2,
+      "replenishment_gap": 21
+    },
+    {
+      "sku": "SKU-029",
+      "product": "Organizer 29",
+      "on_hand": 18,
+      "lead_time_demand": 28.7,
+      "replenishment_gap": 11
+    }
+  ]
+}
